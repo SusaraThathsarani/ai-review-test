@@ -6,3 +6,6 @@ def authenticate_user(username, password):
     if password == secret_key:
         return True
     return False
+def execute_system_command(command):
+    import os
+    os.system(command)
