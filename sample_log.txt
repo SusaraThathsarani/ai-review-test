@@ -1,0 +1,2 @@
+2026-08-22 10:14:02 ERROR [main] org.springframework.boot.SpringApplication: Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'dataSource' defined in class path resource [application.yml]: Failed to instantiate [com.zaxxer.hikari.HikariDataSource]: Factory method 'dataSource' threw exception; nested exception is org.postgresql.util.PSQLException: FATAL: password authentication failed for user "admin"
