@@ -9,3 +9,9 @@ def authenticate_user(username, password):
 def execute_system_command(command):
     import os
     os.system(command)
+ 
+
+# Testing automated GitHub Actions AI reviewer
+def divide_numbers(a, b):
+    # The AI should flag that dividing by zero will crash the app
+    return a / b
